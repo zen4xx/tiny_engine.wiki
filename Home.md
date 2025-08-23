@@ -29,7 +29,6 @@ Table of Contents
         getFPSCount
     Window access
         getWindow
-    Notes, thread-safety & lifetime
 
 Overview
 
@@ -381,11 +380,4 @@ Notes
 
     Use with care; the engine retains ownership. Do not destroy the window yourself.
     Use only for GLFW calls not wrapped by the engine.
-
-Notes, thread-safety & lifetime
-
-    These inline methods forward directly to internal renderer/window. Ensure the engine object outlives all use.
-    Not thread-safe: calling renderer/window APIs from different threads without synchronization may cause undefined behavior. Protect calls with mutexes or perform all rendering-related calls on a single thread (recommended).
-    Many functions accept and copy std::string and std::vector parameters. To avoid allocations, construct objects prior to per-frame calls or modify the API to accept rvalue references / spans.
-    Resource loading (gltf, textures) may be synchronous. For responsive apps, load large assets on background threads and only add to renderer on the render thread.
 
