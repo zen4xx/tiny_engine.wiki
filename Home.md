@@ -62,7 +62,7 @@ Signature:
 ```cpp
 inline void update()
 ```
-Polls OS events.
+Polls events.
 
 Behavior
 
