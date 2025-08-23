@@ -30,10 +30,6 @@ Table of Contents
     Window access
         getWindow
     Notes, thread-safety & lifetime
-    Examples
-        Basic render loop
-        Loading a glTF model
-    Changelog
 
 Overview
 
