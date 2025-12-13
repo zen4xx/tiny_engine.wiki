@@ -137,12 +137,27 @@ Notes
 
     Ownership semantics depend on tiny_engine::Object implementation.
 
+deleteObject(scene name, obj name)
+
 ```cpp
 deleteObject(const std::string &scene_name, const std::string &obj_name)
 ```
 Description
 
     Deleting an object by scene name and object name
+
+Notes
+
+    Is not thread-safety yet
+
+deleteObject(obj)
+
+```cpp
+deleteObject(const tiny_engine::Object &obj)
+```
+Description
+
+    Deleting an object by object ref
 
 Notes
 
