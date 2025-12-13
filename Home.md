@@ -10,6 +10,7 @@ Table of Contents
     Scene management
         createScene
         addObject (three overloads)
+        deleteObject (two overloads)
         updateScene
         drawScene
         setView
@@ -135,6 +136,17 @@ Parameters
 Notes
 
     Ownership semantics depend on tiny_engine::Object implementation.
+
+```cpp
+deleteObject(const std::string &scene_name, const std::string &obj_name)
+```
+Description
+
+    Deleting an object by scene name and object name
+
+Notes
+
+    Is not thread-safety yet
 
 updateScene
 
