@@ -148,7 +148,7 @@ Description
 
 Notes
 
-    Is not thread-safety yet
+    thread-safe
 
 deleteObject(obj)
 
@@ -161,7 +161,7 @@ Description
 
 Notes
 
-    Is not thread-safety yet
+    thread-safe
 
 updateScene
 
